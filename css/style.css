@@ -1,0 +1,103 @@
+ :root{
+      --bg1: #0f172a;
+      --bg2: #0b3a66; 
+      --accent: #ffd166;
+      --muted: #89a1c4;
+      --glass: rgba(255,255,255,0.06);
+      --radius-lg: 20px;
+      --fw-strong: 700;
+      --fw-medium: 500;
+      --max-width: 1100px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(135deg,var(--bg1),var(--bg2));
+      color: #e6eef6;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px;
+    }
+    .yo{
+      width:100%;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(226, 2, 2, 0.01));
+      border-radius:calc(var(--radius-lg) + 6px);
+      padding:48px;
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:28px;
+      align-items:center;
+      box-shadow: 0 10px 30px rgba(2, 6, 23, 0.76), inset 0 1px 0 rgba(255,255,255,0.02);
+      backdrop-filter: blur(6px) saturate(120%);
+      border: 1px solid rgba(199, 17, 17, 0.04);
+    }
+    .nombre{
+      font-size: clamp(32px, 5.2vw, 56px);
+      line-height:1;
+      font-weight:var(--fw-strong);
+      letter-spacing:-0.02em;
+      margin-bottom:12px;
+    }
+    .meta{
+      display:flex;
+      gap:14px;
+      align-items:center;
+      margin-bottom:18px;
+      color:var(--muted);
+      font-weight:var(--fw-medium);
+    }
+    .profesion{
+      font-size:18px;
+      color: #26c8ce;
+    }
+    .bio{
+      color: #d6e3f6;
+      max-width:62ch;
+      font-size:16px;
+      line-height:1.6;
+    }
+
+    /* Tarjeta de imagen */
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:18px;
+      border-radius:16px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:14px;
+
+    }
+    .photo-wrap{
+      width:260px;
+      height:260px;
+      border-radius:18px;
+      overflow:hidden;
+      display:grid;
+      place-items:center;
+      background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      box-shadow: 0 8px 24px rgba(2,6,23,0.5);
+      transition: transform 0.45s cubic-bezier(.2,.9,.2,1), box-shadow 0.35s;
+    }
+    .photo-wrap img{
+      width:100%;
+      height:100%;
+    }
+    .photo-wrap:hover{transform: translateY(-6px) scale(1.01); box-shadow:0 20px 40px rgba(2,6,23,0.6)}
+    .photo-wrap:hover img{transform:scale(1)}
+
+    .pie-de-foto{
+      text-align:center;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .Bienvenida{
+      padding:8px 12px;
+      color:var(--accent);
+      font-weight:700;
+      font-size:23px;
+      letter-spacing:0.02em;
+    }
